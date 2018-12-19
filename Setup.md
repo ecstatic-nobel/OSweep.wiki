@@ -18,4 +18,4 @@ cd /opt/splunk/etc/apps/osweep/bin
 bash py_pkg_update.sh
 ```
 
-[Commands](https://github.com/leunammejii/osweep/wiki/Commands)...  
+Go to [Commands](https://github.com/leunammejii/osweep/wiki/Commands)  
