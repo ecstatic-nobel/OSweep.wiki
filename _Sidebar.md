@@ -6,7 +6,7 @@
 - [Usage](https://github.com/leunammejii/osweep/wiki/Usage)  
     - [Feed Overview](https://github.com/leunammejii/osweep/wiki/Feed-Overview-Dashboard)  
     - [The Round Table](https://github.com/leunammejii/osweep/wiki/The-Round-Table-Dashboard)  
-    - [Certificate Search](https://github.com/leunammejii/osweep/wiki/Certificate-Search)  
+    - [Certificate Search](https://github.com/leunammejii/osweep/wiki/Certificate-Search-Dashboard)  
     - [Cybercrime Tracker](https://github.com/leunammejii/osweep/wiki/Cybercrime-Tracker-Dashboard)  
     - [Cymon](https://github.com/leunammejii/osweep/wiki/Cymon-Dashboard)  
     - [GreyNoise](https://github.com/leunammejii/osweep/wiki/GreyNoise-Dashboard)  
