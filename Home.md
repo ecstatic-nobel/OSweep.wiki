@@ -12,4 +12,4 @@ See where this is headed? You're about to get a pink slip and walked out of the 
 
 So why did you get pwned? You know that if you wasted time gathering all the IOCs for that one alert manually, it would have taken you half of your shift to complete and you would've got pwned regardless.  
 
-The fix? **OSweep™**. Learn more ![]()  
+The fix? **OSweep™**. Click [here](https://github.com/leunammejii/osweep/wiki/Prerequisites) to get started.  
