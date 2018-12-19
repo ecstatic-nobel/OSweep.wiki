@@ -4,6 +4,8 @@
 - [Setup](https://github.com/leunammejii/osweep/wiki/Setup)  
 - [Commands](https://github.com/leunammejii/osweep/wiki/Commands)  
 - [Usage](https://github.com/leunammejii/osweep/wiki/Usage)  
+    - [feedOverview](https://github.com/leunammejii/osweep/wiki/feedOverview)  
+    - [theRoundTable](https://github.com/leunammejii/osweep/wiki/theRoundTable)  
     - [crtsh](https://github.com/leunammejii/osweep/wiki/crtsh)  
     - [cybercrimeTracker](https://github.com/leunammejii/osweep/wiki/cybercrimeTracker)  
     - [cymon](https://github.com/leunammejii/osweep/wiki/cymon)  
