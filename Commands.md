@@ -1,4 +1,3 @@
-#### Commands  
 The following commands are included in the OSweep Splunk app:  
 - crtsh - https://crt.sh/  
 - cybercrimeTracker - http://cybercrime-tracker.net/index.php  
