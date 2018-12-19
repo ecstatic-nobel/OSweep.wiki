@@ -17,3 +17,4 @@
 5. [Destroy](https://github.com/leunammejii/osweep/wiki/Destroy)  
 6. [Things to Know](https://github.com/leunammejii/osweep/wiki/Things-to-Know)  
 7. [Troubleshooting](https://github.com/leunammejii/osweep/wiki/Troubleshooting)  
+8. [Coming Soon](https://github.com/leunammejii/osweep/wiki/Coming-Soon)  
