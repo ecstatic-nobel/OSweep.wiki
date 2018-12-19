@@ -1,4 +1,4 @@
-#### Setup  
+To get started:  
 1. Open a terminal and run the following commands as the user running Splunk:  
 ```bash
 cd /opt/splunk/etc/apps
