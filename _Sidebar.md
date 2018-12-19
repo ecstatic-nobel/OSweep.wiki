@@ -1,5 +1,5 @@
 #### Table of Contents  
-- [Welcome](https://github.com/leunammejii/osweep/wiki/Welcome-to-the-OSweep%E2%84%A2-wiki!)  
+- [Home](https://github.com/leunammejii/osweep/wiki)  
 - [Prerequisites](https://github.com/leunammejii/osweep/wiki/Prerequisites)  
 - [Setup](https://github.com/leunammejii/osweep/wiki/Setup)  
 - [Commands](https://github.com/leunammejii/osweep/wiki/Commands)  
