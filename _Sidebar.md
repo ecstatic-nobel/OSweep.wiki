@@ -15,5 +15,5 @@
     - [urlhaus](https://github.com/leunammejii/osweep/wiki/urlhaus)  
     - [urlscan](https://github.com/leunammejii/osweep/wiki/urlscan)  
 5. [Destroy](https://github.com/leunammejii/osweep/wiki/Destroy)  
-6. [Things to Know](https://github.com/leunammejii/osweep/wiki/Things to Know)  
+6. [Things to Know](https://github.com/leunammejii/osweep/wiki/Things_to_Know)  
 7. [Troubleshooting](https://github.com/leunammejii/osweep/wiki/Troubleshooting)  
