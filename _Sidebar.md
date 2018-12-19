@@ -1,5 +1,5 @@
 #### Table of Contents  
-1. Prerequisites  
+1. [Prerequisites](https://github.com/leunammejii/osweep/wiki/Prerequisites)  
 2. Setup  
 3. Commands  
 4. Usage  
