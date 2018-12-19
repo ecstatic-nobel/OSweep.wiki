@@ -1,4 +1,3 @@
-#### Usage  
 OSweep includes the following dashboards:  
 - [Feed Overview](https://github.com/leunammejii/osweep/wiki/Feed-Overview-Dashboard)  
 - [The Round Table](https://github.com/leunammejii/osweep/wiki/The-Round-Table-Dashboard)  
