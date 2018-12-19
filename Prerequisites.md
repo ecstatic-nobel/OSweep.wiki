@@ -3,5 +3,4 @@
 - Python 2.7.14 ($SPLUNK_HOME/bin/python)  
 - Splunk 7.1.3+  
 
-Next  
-[Setup](https://github.com/leunammejii/osweep/wiki/Setup)  
+Go to [Setup](https://github.com/leunammejii/osweep/wiki/Setup)  
