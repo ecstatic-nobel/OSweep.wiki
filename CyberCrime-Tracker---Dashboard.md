@@ -1,4 +1,3 @@
-**CyberCrime Tracker - Dashboard**
 1. Switch to the **CyberCrime Tracker** dashboard in the OSweep™ app.
 2. Add the list of IOCs to the 'Domain, IP (+)' textbox.  
 3. Select whether the results will be grouped and how from the dropdowns.  
