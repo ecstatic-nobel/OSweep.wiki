@@ -1,4 +1,3 @@
-**<span>urlscan</span>.io - Dashboard**
 1. Switch to the **<span>urlscan</span>.io** dashboard in the OSweep™ app.  
 2. Add the list of IOCs to the 'Domain, IP, SHA256 (+)' textbox.  
 3. Select whether the results will be grouped and how from the dropdowns.  
