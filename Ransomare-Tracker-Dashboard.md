@@ -1,4 +1,3 @@
-**Ransomare Tracker - Dashboard**
 1. Manually download data feed (one-time only)  
 ```
 | ransomwareTracker feed
