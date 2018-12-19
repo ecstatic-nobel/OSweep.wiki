@@ -1,4 +1,4 @@
-#### Things to Know  
+Here are some things to keep in mind:  
 - All commands accept input from the pipeline. Either use the `fields` or `table` command to select one field containing the values that the command accepts and pipe it to the command with the first argument being the field name.  
     ```
     <search>
