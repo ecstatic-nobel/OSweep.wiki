@@ -13,7 +13,7 @@
     - [Phishing Catcher](https://github.com/leunammejii/osweep/wiki/Phishing-Catcher-Dashboard)  
     - [Phishing Kit Tracker](https://github.com/leunammejii/osweep/wiki/Phishing-Kit-Tracker-Dashboard)  
     - [Ransomware Tracker](https://github.com/leunammejii/osweep/wiki/Ransomware-Tracker-Dashboard)  
-    - [Threatcrowd](https://github.com/leunammejii/osweep/wiki/ThreatCrowd-Dasboard)  
+    - [Threatcrowd](https://github.com/leunammejii/osweep/wiki/ThreatCrowd-Dashboard)  
     - [Twitter](https://github.com/leunammejii/osweep/wiki/Twitter-Dashboard)  
     - [URLhaus](https://github.com/leunammejii/osweep/wiki/URLhaus-Dashboard)  
     - [urlscan.io](https://github.com/leunammejii/osweep/wiki/urlscan.io-Dashboard)  
