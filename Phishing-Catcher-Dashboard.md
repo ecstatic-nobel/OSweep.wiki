@@ -1,4 +1,3 @@
-**Phishing Catcher - Dashboard**  
 1. Switch to the **Phishing Catcher** dashboard in the OSweep™ app.  
 2. Select whether you want to monitor the logs in realtime or add a list of domains.  
 3. If Monitor Mode is "Yes":  
