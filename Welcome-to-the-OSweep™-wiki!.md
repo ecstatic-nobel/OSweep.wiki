@@ -1,5 +1,3 @@
-## Welcome to the OSweep™ wiki!
-
 # [OSweep™]  
 ##### Don't Just Search OSINT. Sweep It.  
 
