@@ -1,19 +1,19 @@
 #### Table of Contents  
 1. [Prerequisites](https://github.com/leunammejii/osweep/wiki/Prerequisites)  
-2. Setup  
-3. Commands  
-4. Usage  
-    - crtsh  
-    - cybercrimeTracker  
-    - cymon  
-    - greyNoise  
-    - phishingCatcher  
-    - phishingKitTracker  
-    - ransomwareTracker  
-    - threatcrowd  
-    - twitter  
-    - urlhaus  
-    - urlscan  
-5. Destroy  
-6. Things to Know  
-7. Troubleshooting  
+2. [Setup](https://github.com/leunammejii/osweep/wiki/Setup)  
+3. [Commands](https://github.com/leunammejii/osweep/wiki/Commands)  
+4. [Usage](https://github.com/leunammejii/osweep/wiki/Usage)  
+    - [crtsh](https://github.com/leunammejii/osweep/wiki/crtsh)  
+    - [cybercrimeTracker](https://github.com/leunammejii/osweep/wiki/cybercrimeTracker)  
+    - [cymon](https://github.com/leunammejii/osweep/wiki/cymon)  
+    - [greyNoise](https://github.com/leunammejii/osweep/wiki/greyNoise)  
+    - [phishingCatcher](https://github.com/leunammejii/osweep/wiki/phishingCatcher)  
+    - [phishingKitTracker](https://github.com/leunammejii/osweep/wiki/phishingKitTracker)  
+    - [ransomwareTracker](https://github.com/leunammejii/osweep/wiki/ransomwareTracker)  
+    - [threatcrowd](https://github.com/leunammejii/osweep/wiki/threatcrowd)  
+    - [twitter](https://github.com/leunammejii/osweep/wiki/twitter)  
+    - [urlhaus](https://github.com/leunammejii/osweep/wiki/urlhaus)  
+    - [urlscan](https://github.com/leunammejii/osweep/wiki/urlscan)  
+5. [Destroy](https://github.com/leunammejii/osweep/wiki/Destroy)  
+6. [Things to Know](https://github.com/leunammejii/osweep/wiki/Things to Know)  
+7. [Troubleshooting](https://github.com/leunammejii/osweep/wiki/Troubleshooting)  
