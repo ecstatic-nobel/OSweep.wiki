@@ -1,4 +1,3 @@
-**Twitter - Dashboard**
 1. Switch to the **Twitter** dashboard in the OSweep app.
 2. Add the list of IOCs to the "Search Term (+)" textbox.
 3. Click "Submit".
