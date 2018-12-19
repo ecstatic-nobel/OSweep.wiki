@@ -1,4 +1,3 @@
-**GreyNoise - Dashboard**  
 1. Manually download data feed (one-time only)  
 ```
 | greyNoise feed
