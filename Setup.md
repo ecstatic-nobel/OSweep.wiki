@@ -2,11 +2,11 @@ To get started:
 1. Open a terminal and run the following commands as the user running Splunk:  
 ```bash
 cd /opt/splunk/etc/apps
-git clone https://github.com/leunammejii/osweep.git
-mv osweep-master osweep
+git clone https://github.com/leunammejii/osweep.git || wget https://github.com/leunammejii/osweep/archive/master.zip
+ls osweep || unzip -o osweep-master.zip && mv osweep-master osweep && mv osweep.zip .osweep.zip
 sudo -H -u $SPLUNK_USER /opt/splunk/bin/splunk restart # $SPLUNK_USER = User running Splunk
 ```
-2. Edit "config.py" and add the necessary values as strings to the config file:  
+2. Edit "config.py" and add the necessary values as strings (surrounded by quotes) to the config file:  
 ```bash
 vim ./osweep/etc/config.py
 ```
