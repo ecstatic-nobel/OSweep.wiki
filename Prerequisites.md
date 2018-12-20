@@ -3,7 +3,8 @@ Before getting started, ensure you have the following:
 - Python 2.7.14 ($SPLUNK_HOME/bin/python)  
 - Splunk 7.1.3+  
 - Deb Packages  
-  - python-pip    
+  - gcc  
+  - python-pip  
 
 **CentOS 7+**  
 - Python 2.7.14 ($SPLUNK_HOME/bin/python)  
