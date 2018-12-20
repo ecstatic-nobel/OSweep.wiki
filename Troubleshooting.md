@@ -1,7 +1,8 @@
 If you are experiencing issues with OSweep, please check the following first:  
 - Check the connection to the Internet  
+- Ensure that OSweep is installed under `$SPLUNK_HOME/etc/apps/osweep`  
 - Ensure that the correct user recursively owns $SPLUNK_HOME  
-- Ensure that OSweep is installed in `$SPLUNK_HOME/etc/apps/osweep`  
+- Check the Splunk logs (mainly splunkd.log) under `$SPLUNK_HOME/var/log/splunk/` for any Splunk configuration issues  
 
 Here are some other issues you might experience:  
 - The `Feed Overview` dashboard is not populating:   
@@ -10,7 +11,7 @@ Here are some other issues you might experience:
     | <OSWEEP_COMMAND> feed
     ```
 - You're API key is not working:  
-  - Ensure that the key values are in quotes.  
+  - Ensure that the key values are in quotes  
 
 
 Go to [Coming Soon](https://github.com/leunammejii/osweep/wiki/Coming-Soon)
