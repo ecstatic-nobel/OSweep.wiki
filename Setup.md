@@ -2,7 +2,7 @@ To get started:
 1. Open a terminal and run the following commands as the user running Splunk:  
 ```bash
 cd /opt/splunk/etc/apps
-git clone https://github.com/leunammejii/osweep.git || wget https://github.com/leunammejii/osweep/archive/master.zip
+git clone https://github.com/ecstatic-nobel/osweep.git || wget https://github.com/ecstatic-nobel/osweep/archive/master.zip
 ls osweep || unzip -o osweep-master.zip && mv osweep-master osweep && mv osweep.zip .osweep.zip
 sudo -H -u $SPLUNK_USER /opt/splunk/bin/splunk restart # $SPLUNK_USER = User running Splunk
 ```
