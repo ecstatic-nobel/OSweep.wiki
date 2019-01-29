@@ -1,5 +1,5 @@
 To get started:  
-1. Open a terminal and run the following commands as the user running Splunk:  
+1. If installing manually, open a terminal and run the following commands as the user running Splunk. If installing from Splunk web, skip this step:  
 ```bash
 cd /opt/splunk/etc/apps
 git clone https://github.com/ecstatic-nobel/osweep.git || wget https://github.com/ecstatic-nobel/osweep/archive/master.zip
