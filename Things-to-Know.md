@@ -14,4 +14,4 @@ Here are some things to keep in mind:
     | stats values(url) AS url BY payload
     ```
 
-Go to [Troubleshooting](https://github.com/leunammejii/osweep/wiki/Troubleshooting)
+Go to [Troubleshooting](https://github.com/ecstatic-nobel/OSweep/wiki/Troubleshooting)
