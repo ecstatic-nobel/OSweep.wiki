@@ -17,4 +17,4 @@ Before getting started, ensure you have the following:
 **Optional Packages**  
 - Git  
 
-Go to [Setup](https://github.com/leunammejii/osweep/wiki/Setup)  
+Go to [Setup](https://github.com/ecstatic-nobel/OSweep/wiki/Setup)  
