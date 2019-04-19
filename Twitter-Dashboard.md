@@ -2,7 +2,7 @@
 2. Add the list of IOCs to the "Search Term (+)" textbox.
 3. Click "Submit".
 
-![Twitter - Dashboard](https://github.com/leunammejii/osweep/blob/master/static/assets/twitter_dashboard.png)  
+![Twitter - Dashboard](https://github.com/ecstatic-nobel/OSweep/blob/master/static/assets/twitter_dashboard.png)  
 
 **Twitter - Adhoc**
 ```
