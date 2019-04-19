@@ -7,7 +7,7 @@
 4. Select whether the results will be grouped and how from the dropdowns.  
 5. Click 'Submit'.  
 
-![GreyNoise - Dashboard](https://github.com/leunammejii/osweep/blob/master/static/assets/greynoise_dashboard.png)  
+![GreyNoise - Dashboard](https://github.com/ecstatic-nobel/OSweep/blob/master/static/assets/greynoise_dashboard.png)  
 
 **GreyNoise - Adhoc**  
 ```
