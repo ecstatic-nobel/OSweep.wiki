@@ -3,7 +3,7 @@
 3. Select whether the results will be grouped and how from the dropdowns.  
 4. Click 'Submit'.  
 
-![urlscanio - Dashboard](https://github.com/leunammejii/osweep/blob/master/static/assets/urlscan_dashboard.png)  
+![urlscanio - Dashboard](https://github.com/ecstatic-nobel/OSweep/blob/master/static/assets/urlscan_dashboard.png)  
 
 **<span>urlscan</span>.io - Adhoc**
 ```
