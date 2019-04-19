@@ -3,7 +3,7 @@
 3. Select "Yes" or "No" from the "Wildcard" dropdown to search for subdomains.  
 4. Click "Submit".  
 
-![crtsh - Dashboard](https://github.com/leunammejii/osweep/blob/master/static/assets/crtsh_dashboard.png)  
+![crtsh - Dashboard](https://github.com/ecstatic-nobel/OSweep/blob/master/static/assets/crtsh_dashboard.png)  
 
 **Certificate Search - Adhoc**
 ```
