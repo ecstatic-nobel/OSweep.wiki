@@ -3,4 +3,4 @@
 3. Select the IOC type.  
 4. Click 'Submit'.  
 
-![ThreatCrowd - Dashboard](https://github.com/leunammejii/osweep/blob/master/static/assets/threatcrowd_dashboard.png)  
+![ThreatCrowd - Dashboard](https://github.com/ecstatic-nobel/OSweep/blob/master/static/assets/threatcrowd_dashboard.png)  
