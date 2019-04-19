@@ -7,7 +7,7 @@
 4. Select whether the results will be grouped and how from the dropdowns.  
 5. Click 'Submit'.  
 
-![URLhaus - Dashboard](https://github.com/leunammejii/osweep/blob/master/static/assets/urlhaus_dashboard.png)  
+![URLhaus - Dashboard](https://github.com/ecstatic-nobel/OSweep/blob/master/static/assets/urlhaus_dashboard.png)  
 
 **URLhaus - Adhoc**
 ```
