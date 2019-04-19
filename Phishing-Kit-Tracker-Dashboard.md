@@ -4,4 +4,4 @@
 ```
 2. Switch to the **Phishing Kit Tracker** dashboard in the OSweep™ app.  
 
-![Phishing Kit Tracker - Dashboard](https://github.com/leunammejii/osweep/blob/master/static/assets/phishingKitTracker_dashboard.png)  
+![Phishing Kit Tracker - Dashboard](https://github.com/ecstatic-nobel/OSweep/blob/master/static/assets/phishingKitTracker_dashboard.png)  
