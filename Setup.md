@@ -3,7 +3,7 @@ To get started:
 ```bash
 cd /opt/splunk/etc/apps
 git clone https://github.com/ecstatic-nobel/OSweep.git || wget https://github.com/ecstatic-nobel/OSweep/archive/master.zip
-ls OSweep || unzip -o OSweep-master.zip && mv OSweep-master OSweep && mv OSweep.zip .OSweep.zip
+ls OSweep || unzip -o master.zip && mv OSweep-master OSweep && mv master.zip .OSweep-master.zip
 sudo -H -u $SPLUNK_USER /opt/splunk/bin/splunk restart # $SPLUNK_USER = User running Splunk
 ```
 2. Edit "config.py" and add the necessary values as strings (surrounded by quotes) to the config file:  
