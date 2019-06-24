@@ -1,6 +1,6 @@
 1. Manually download data feed (one-time only)  
 ```
-| phishingKitTracker feed
+| phishingKitTracker git
 ```
 2. Switch to the **Phishing Kit Tracker** dashboard in the OSweep™ app.  
 3. Choose an option from the `IOC Type` dropdown.  
