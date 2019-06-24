@@ -1,7 +1,6 @@
 The following commands are included in the OSweep Splunk app:  
 - crtsh - https://crt.sh/  
 - cybercrimeTracker - http://cybercrime-tracker.net/index.php  
-- cymon - https://cymon.io/  
 - greyNoise - https://greynoise.io/  
 - hybridAnalysis - https://www.hybrid-analysis.com/  
 - malshare - https://malshare.com/  
