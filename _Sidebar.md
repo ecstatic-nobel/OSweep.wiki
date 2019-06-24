@@ -7,7 +7,6 @@
     - [OSINT Sweep](https://github.com/ecstatic-nobel/OSweep/wiki/OSINT-Sweep-Dashboard)  
     - [Certificate Search](https://github.com/ecstatic-nobel/OSweep/wiki/Certificate-Search-Dashboard)  
     - [Cybercrime Tracker](https://github.com/ecstatic-nobel/OSweep/wiki/Cybercrime-Tracker-Dashboard)  
-    - [Cymon](https://github.com/ecstatic-nobel/OSweep/wiki/Cymon-Dashboard)  
     - [GreyNoise](https://github.com/ecstatic-nobel/OSweep/wiki/GreyNoise-Dashboard)  
     - [Hybrid-Analysis](https://github.com/ecstatic-nobel/OSweep/wiki/Phishing-Catcher-Dashboard) 
     - [MalShare](https://github.com/ecstatic-nobel/OSweep/wiki/Phishing-Catcher-Dashboard) 
