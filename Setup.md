@@ -12,10 +12,11 @@ vim ./OSweep/etc/config.py
 ```
 Note: Values for the proxies should be the full URL including the port (ex. http://\<IP Adress\>:\<Port\>).  
 3. Save "config.py" and close the terminal.  
-4. Install Pip packages:  
+4. Install/Upgrade Pip packages:  
 ```bash
 cd /opt/splunk/etc/apps/OSweep/bin
-bash py_pkg_update.sh
+rm -rf _tp_modules/*
+sudo pip install -r requirements.txt -t _tp_modules/
 ```
 
 Go to [Commands](https://github.com/ecstatic-nobel/OSweep/wiki/Commands)  
