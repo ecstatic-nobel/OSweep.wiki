@@ -15,7 +15,7 @@ Note: Values for the proxies should be the full URL including the port (ex. http
 4. Install/Upgrade Pip packages:  
 ```bash
 cd /opt/splunk/etc/apps/OSweep/bin
-rm -rf _tp_modules/*
+sudo rm -rf _tp_modules/*
 sudo pip install -r requirements.txt -t _tp_modules/
 ```
 
